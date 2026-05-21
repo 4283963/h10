@@ -1,0 +1,40 @@
+captcha:
+  api_endpoint: "http://localhost:5000/solve"
+  api_key: null
+  timeout: 30
+  max_retries: 3
+
+telegram:
+  enabled: false
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  channel_id: "YOUR_CHANNEL_ID"
+  notify_on_success: true
+  notify_on_error: true
+  notify_on_captcha: true
+
+scraper:
+  headless: true
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  timeout: 30
+  max_concurrent_tasks: 3
+  retry_count: 3
+  delay_between_requests: [1.0, 3.0]
+  screenshot_on_error: true
+  cookie_dir: "./cookies"
+  screenshot_dir: "./screenshots"
+
+obfuscator:
+  enabled: true
+  aggressive_level: 2
+  min_delay: 1.0
+  max_delay: 7.0
+
+price_manager:
+  enabled: true
+  strategy_file: "./config/price_strategy.yaml"
+  adjust_interval_hours: 1
+  auto_start: true
+
+accounts_file: "./config/accounts.yaml"
+products_file: "./config/products.yaml"
+log_file: "./logs/xianyu.log"

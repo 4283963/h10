@@ -1,0 +1,18 @@
+accounts:
+  - username: "seller_account_01"
+    password: "your_password_here"
+    phone: "13800138000"
+    proxy: null
+    cookie_path: null
+
+  - username: "seller_account_02"
+    password: "your_password_here"
+    phone: "13900139000"
+    proxy: "http://127.0.0.1:7890"
+    cookie_path: null
+
+  - username: "seller_account_03"
+    password: "your_password_here"
+    phone: "13700137000"
+    proxy: null
+    cookie_path: null

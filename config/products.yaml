@@ -1,0 +1,156 @@
+products:
+  - title: "iPhone 15 Pro Max 256G 原色钛金属 几乎全新"
+    description: |
+      自用 iPhone 15 Pro Max，256G 原色钛金属版本
+      购买于 2023 年 10 月，使用爱惜，无磕碰无划痕
+      电池健康度 98%，全程带壳使用
+      配件齐全，包装盒、充电器、数据线都在
+      支持当面验货，非人为损坏可提供 7 天质保
+      诚心出售，非诚勿扰
+    price: 7999.00
+    original_price: 9999.00
+    images:
+      - "./images/iphone15_01.jpg"
+      - "./images/iphone15_02.jpg"
+      - "./images/iphone15_03.jpg"
+    category: "手机"
+    tags: ["iPhone", "苹果", "二手手机", "几乎全新"]
+    location: "北京市朝阳区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: null
+
+  - title: "Sony WH-1000XM5 无线降噪耳机 黑色"
+    description: |
+      Sony 顶级降噪耳机 WH-1000XM5
+      购买于 2024 年 3 月，使用时长不超过 50 小时
+      降噪效果出色，音质完美
+      配件齐全，包装盒在
+      支持面交或顺丰包邮
+    price: 1899.00
+    original_price: 2699.00
+    images:
+      - "./images/sony_01.jpg"
+      - "./images/sony_02.jpg"
+    category: "数码配件"
+    tags: ["Sony", "降噪耳机", "无线耳机"]
+    location: "上海市浦东新区"
+    freight: "包邮"
+    condition: "全新"
+    account: "seller_account_01"
+
+  - title: "MacBook Pro 14 英寸 M3 Pro 18G+512G"
+    description: |
+      MacBook Pro 14 寸 M3 Pro 芯片
+      18GB 统一内存，512GB 固态硬盘
+      深空灰色，购买于 2024 年 2 月
+      电池循环次数 42 次，健康度 100%
+      带原装充电器和数据线
+      支持官方保修到 2025 年 2 月
+    price: 12999.00
+    original_price: 16999.00
+    images:
+      - "./images/macbook_01.jpg"
+      - "./images/macbook_02.jpg"
+      - "./images/macbook_03.jpg"
+      - "./images/macbook_04.jpg"
+    category: "笔记本电脑"
+    tags: ["MacBook", "苹果", "M3", "笔记本"]
+    location: "深圳市南山区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: null
+
+  - title: "Nintendo Switch OLED 版本 白色"
+    description: |
+      Nintendo Switch OLED 白色版本
+      购买于 2023 年 10 月，成色 99 新
+      屏幕无划痕，摇杆不漂移
+      配件齐全，带 256G 内存卡
+      送游戏：塞尔达传说 王国之泪
+    price: 1999.00
+    original_price: 2599.00
+    images:
+      - "./images/switch_01.jpg"
+      - "./images/switch_02.jpg"
+    category: "游戏机"
+    tags: ["Switch", "任天堂", "游戏机"]
+    location: "广州市天河区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: "seller_account_02"
+
+  - title: "Dyson V15 Detect 无线吸尘器"
+    description: |
+      Dyson V15 Detect 顶配版本
+      购买于 2024 年 1 月，使用很少
+      激光探测功能强大，吸力强劲
+      配件齐全，所有吸头都在
+      支持面交验货
+    price: 3299.00
+    original_price: 4990.00
+    images:
+      - "./images/dyson_01.jpg"
+    category: "家用电器"
+    tags: ["Dyson", "戴森", "吸尘器"]
+    location: "杭州市西湖区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: null
+
+  - title: "iPad Air 5 代 256G 深空灰 WiFi 版"
+    description: |
+      iPad Air 第五代，M1 芯片
+      256GB 存储，WiFi 版本
+      深空灰色，购买于 2023 年 11 月
+      外观完美无瑕疵，电池健康 100%
+      带原装充电器，送保护套和钢化膜
+    price: 3999.00
+    original_price: 5499.00
+    images:
+      - "./images/ipad_01.jpg"
+      - "./images/ipad_02.jpg"
+    category: "平板电脑"
+    tags: ["iPad", "苹果", "平板电脑"]
+    location: "成都市武侯区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: null
+
+  - title: "Sony A7M4 全画幅微单相机 套机"
+    description: |
+      Sony A7IV (A7M4) 全画幅微单相机
+      搭配 FE 24-70mm F4 ZA OSS 镜头
+      购买于 2023 年 8 月，快门次数 3200 次
+      成色 98 新，无拆无修
+      配件：原装电池 2 块，充电器，相机包
+      支持当面验货，测试
+    price: 14500.00
+    original_price: 18999.00
+    images:
+      - "./images/sony_camera_01.jpg"
+      - "./images/sony_camera_02.jpg"
+    category: "摄影摄像"
+    tags: ["Sony", "微单", "全画幅", "相机"]
+    location: "南京市鼓楼区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: "seller_account_03"
+
+  - title: "Apple Watch Series 9 45mm GPS 版本"
+    description: |
+      Apple Watch Series 9
+      45mm 表盘，GPS 版本
+      星光色铝金属表壳，星光色运动型表带
+      购买于 2024 年 2 月，几乎全新
+      电池健康 100%，带原装充电器
+    price: 2499.00
+    original_price: 3199.00
+    images:
+      - "./images/watch_01.jpg"
+    category: "智能手表"
+    tags: ["Apple Watch", "苹果", "智能手表"]
+    location: "武汉市洪山区"
+    freight: "包邮"
+    condition: "几乎全新"
+    account: null

@@ -1,0 +1,78 @@
+Screen {
+    background: $surface;
+    color: $text;
+}
+
+Header {
+    background: $primary;
+    color: $text;
+    text-style: bold;
+}
+
+.status-bar {
+    height: 1;
+    background: $panel;
+    color: $text;
+    content-align: center middle;
+    dock: top;
+    padding: 0 2;
+    text-style: dim;
+}
+
+Footer {
+    background: $panel;
+    color: $text;
+}
+
+TabbedContent {
+    height: 1fr;
+}
+
+TabPane {
+    padding: 0;
+    height: 100%;
+}
+
+#main-dashboard {
+    height: 100%;
+}
+
+#main-log-viewer {
+    height: 100%;
+}
+
+#notification-list {
+    height: 100%;
+    overflow-y: auto;
+    padding: 1;
+}
+
+.notification-item {
+    padding: 1;
+    margin-bottom: 1;
+    background: $panel;
+    border: solid $primary;
+    border-left: thick $accent;
+}
+
+ProgressBar {
+    width: 100%;
+}
+
+ProgressBar Bar {
+    width: 100%;
+}
+
+DataTable {
+    background: $surface;
+}
+
+DataTable .datatable--header {
+    background: $panel;
+    color: $text;
+    text-style: bold;
+}
+
+DataTable .datatable--row {
+    height: 1;
+}

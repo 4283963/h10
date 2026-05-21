@@ -1,0 +1,7 @@
+random_factor: 0.05
+base_price_field: "price"
+adjust_interval_hours: 1
+min_price: null
+max_price: null
+prefer_direction: "random"
+active_hours: null
